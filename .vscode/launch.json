@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "ai_story_buddy",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "args": [
+        "--dart-define=ELEVENLABS_API_KEY=cd2650556c58ddc4168a82253027a13357703aa93a3778f91b33e5e75e642168"
+      ]
+    }
+  ]
+}

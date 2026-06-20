@@ -1,0 +1,57 @@
+name: ai_story_buddy
+description: "AI Story Buddy & Quiz Component - Peblo Mobile App Developer Internship Challenge"
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.12.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management (Riverpod)
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+
+  # Text-to-Speech
+  flutter_tts: ^4.2.2
+  http: ^1.2.0
+
+  # Animations & Haptics
+  flutter_animate: ^4.5.0
+  confetti: ^0.7.0
+  vibration: ^3.2.0
+
+  # Immutable models + JSON
+  freezed_annotation: ^2.4.4
+  json_annotation: ^4.9.0
+
+  # Google Fonts
+  google_fonts: ^6.2.1
+  audioplayers: ^6.7.1
+  path_provider: ^2.1.6
+  crypto: ^3.0.7
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Code generators
+  build_runner: ^2.4.13
+  freezed: ^2.5.7
+  json_serializable: ^6.8.0
+  riverpod_generator: ^2.6.3
+
+  # Linting
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/buddy/
+
+dependency_overrides:
+  objective_c:
+    path: ./dummy_objective_c
